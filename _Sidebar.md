@@ -2,6 +2,7 @@
   * [BaseClass](https://github.com/dtv42/HomeControl/wiki/BaseClass)
   * [DataValue](https://github.com/dtv42/HomeControl/wiki/DataValue)
   * [NModbus](https://github.com/dtv42/HomeControl/wiki/NModbus)
+  * [SunSpec](https://github.com/dtv42/HomeControl/wiki/SunSpec)
   * [BControl](https://github.com/dtv42/HomeControl/wiki/BControl)
   * [EM300LR](https://github.com/dtv42/HomeControl/wiki/EM300LR)
   * [ETAPU11](https://github.com/dtv42/HomeControl/wiki/ETAPU11)
