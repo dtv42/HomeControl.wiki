@@ -162,3 +162,11 @@ Sunspec 128-bit integer values: ipv6addr
 128-bit IPv6 address
 Not Configured: 0
 ~~~
+
+#### sunssf
+
+~~~Text
+Sunspec 16-bit integer values: sunssf
+Range: ­‐10...10
+Not Implemented: 0x8000
+~~~
