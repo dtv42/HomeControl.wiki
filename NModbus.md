@@ -180,8 +180,8 @@ The *rtu* command options can also be used in the following sub commands.
 
 #### read Command
 
-| Option || Description |
-| ------ || ----------- |
+| Option | | Description |
+| ------ |-| ----------- |
 | -c | --coil | Reads coil(s) |
 | -d | --discrete | Reads discrete input(s) |
 | -h | --holding | Reads holding register(s) |
@@ -197,8 +197,8 @@ The *rtu* command options can also be used in the following sub commands.
 | -------- | ----------- |
 | First | Data values (JSON array format) |
 
-| Option || Description |
-| ------ || ----------- |
+| Option | | Description |
+| ------ |-| ----------- |
 | -c | --coil | Writes coil(s) |
 | -h | --holding | Writes holding register(s) |
 | -o | --offset &lt;number&gt; | The offset of the first item to write |
@@ -206,8 +206,8 @@ The *rtu* command options can also be used in the following sub commands.
 
 #### monitor Command
 
-| Option || Description |
-| ------ || ----------- |
+| Option | | Description |
+| ------ |-| ----------- |
 | -c | --coil | Reads coil(s) |
 | -d | --discrete | Reads discrete input(s) |
 | -h | --holding | Reads holding register(s) |
@@ -238,8 +238,8 @@ The *tcp* command options can also be used in the following sub commands.
 
 #### read Command
 
-| Option || Description |
-| ------ || ----------- |
+| Option | | Description |
+| -------|-| ----------- |
 | -c | --coil | Reads coil(s) |
 | -d | --discrete | Reads discrete input(s) |
 | -h | --holding | Reads holding register(s) |
@@ -255,8 +255,8 @@ The *tcp* command options can also be used in the following sub commands.
 | -------- | ----------- |
 | First | Data values (JSON array format) |
 
-| Option || Description |
-| ------ || ----------- |
+| Option | | Description |
+| ------ |-| ----------- |
 | -c | --coil | Writes coil(s) |
 | -h | --holding | Writes holding register(s) |
 | -o | --offset &lt;number&gt; | The offset of the first item to write |
@@ -264,8 +264,8 @@ The *tcp* command options can also be used in the following sub commands.
 
 #### monitor Command
 
-| Option || Description |
-| ------ || ----------- |
+| Option | | Description |
+| ------ |-| ----------- |
 | -c | --coil | Reads coil(s) |
 | -d | --discrete | Reads discrete input(s) |
 | -h | --holding | Reads holding register(s) |
@@ -397,7 +397,8 @@ The *RtuMaster* and *RtuSlave* settings allow to specifiy the Modbus RTU master 
 | PUT| /api/RWArray/Short/{offset} | Writes an array of 16 bit integers to a Modbus slave.
 | GET| /api/RWSingle/Short/{offset} | Reads a 16 bit integer from a Modbus slave.
 | PUT| /api/RWSingle/Short/{offset} | Writes a 16 bit integer to a Modbus slave.
- <remarks>Note that this writes a single holding register.</remarks>
+
+Note that this writes a single holding register.
 
 ### UShort Data Values
 
@@ -420,6 +421,7 @@ The *RtuMaster* and *RtuSlave* settings allow to specifiy the Modbus RTU master 
 | PUT| /api/RWArray/Int32/{offset} | Writes an array of 32 bit integers to a Modbus slave.
 | GET| /api/RWSingle/Int32/{offset} | Reads a 32 bit integer from a Modbus slave.
 | PUT| /api/RWSingle/Int32/{offset} | Writes a 32 bit integer to a Modbus slave.
+
 ### UInt32 Data Values
 
 | HTTP | Address | Description |
@@ -482,8 +484,11 @@ The *RtuMaster* and *RtuSlave* settings allow to specifiy the Modbus RTU master 
 | GET| /api/ROSingle/String/{offset} | Reads an ASCII string from a Modbus slave.
 | GET| /api/RWSingle/String/{offset} | Reads an ASCII string from a Modbus slave.
 | PUT| /api/RWSingle/String/{offset} | Writes an ASCII string to a Modbus slave.
-HEX String Data Values
 
+### HEX String Data Values
+
+| HTTP | Address | Description |
+| ---- | ------- | ----------- |
 | GET| /api/ROSingle/HexString/{offset} | Reads an HEX string from a Modbus slave.
 | GET| /api/RWSingle/HexString/{offset} | Reads an HEX string from a Modbus slave.
 | PUT| /api/RWSingle/HexString/{offset} | Writes an HEX string to a Modbus slave.
@@ -495,4 +500,3 @@ HEX String Data Values
 | GET| /api/ROSingle/Bits/{offset} | Reads a 16-bit bit array value from a Modbus slave.
 | GET| /api/RWSingle/Bits/{offset} | Reads a 16-bit bit array value from a Modbus slave.
 | PUT| /api/RWSingle/Bits/{offset} | Writes a 16-bit bit array value to a Modbus slave.
-Models
